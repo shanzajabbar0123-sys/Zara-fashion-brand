@@ -1,0 +1,15 @@
+@import url('https://googleapis.com');
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Inter', sans-serif;
+    background-color: #ffffff;
+    color: #000000;
+    letter-spacing: 0.02em;
+  }
+
+  h1, h2, .font-serif-editorial {
+    font-family: 'Cormorant Garamond', serif;
+  }
+}
